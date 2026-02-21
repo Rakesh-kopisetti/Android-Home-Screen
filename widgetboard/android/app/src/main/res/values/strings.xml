@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WidgetBoard</string>
+    <string name="weather_widget_description">Weather Widget - Shows current temperature</string>
+    <string name="task_widget_description">Task Widget - Shows pending task count</string>
+    <string name="pending_tasks">Pending Tasks</string>
+</resources>
